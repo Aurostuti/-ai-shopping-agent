@@ -1,0 +1,22 @@
+[
+  {"id": "p001", "name": "Zephyr Wireless Mouse", "category": "mouse", "tags": ["wireless", "mouse", "ergonomic"], "store": "NovaMart", "price": 799, "rating": 4.3, "reviews": 2140, "delivery_days": 2, "in_stock": true, "return_days": 7},
+  {"id": "p002", "name": "TrackPro Wireless Mouse", "category": "mouse", "tags": ["wireless", "mouse", "gaming"], "store": "ByteBazaar", "price": 999, "rating": 4.6, "reviews": 5210, "delivery_days": 3, "in_stock": true, "return_days": 10},
+  {"id": "p003", "name": "GlideX Bluetooth Mouse", "category": "mouse", "tags": ["wireless", "bluetooth", "mouse", "compact"], "store": "QuickCart", "price": 649, "rating": 3.9, "reviews": 860, "delivery_days": 1, "in_stock": true, "return_days": 5},
+  {"id": "p004", "name": "SilentClick Wireless Mouse", "category": "mouse", "tags": ["wireless", "mouse", "silent"], "store": "NovaMart", "price": 1149, "rating": 4.7, "reviews": 3320, "delivery_days": 4, "in_stock": true, "return_days": 15},
+
+  {"id": "p005", "name": "AirBeat Wireless Earbuds", "category": "earbuds", "tags": ["wireless", "earbuds", "audio"], "store": "ByteBazaar", "price": 1899, "rating": 4.2, "reviews": 4100, "delivery_days": 2, "in_stock": true, "return_days": 7},
+  {"id": "p006", "name": "PulsePod Pro Earbuds", "category": "earbuds", "tags": ["wireless", "earbuds", "noise-cancelling"], "store": "QuickCart", "price": 2999, "rating": 4.6, "reviews": 6890, "delivery_days": 3, "in_stock": true, "return_days": 10},
+  {"id": "p007", "name": "BudgetBuds Basic", "category": "earbuds", "tags": ["wireless", "earbuds", "budget"], "store": "NovaMart", "price": 999, "rating": 3.7, "reviews": 1500, "delivery_days": 5, "in_stock": true, "return_days": 3},
+
+  {"id": "p008", "name": "TrailBlazer Backpack 30L", "category": "backpack", "tags": ["backpack", "travel", "laptop"], "store": "GearHouse", "price": 1799, "rating": 4.4, "reviews": 2210, "delivery_days": 4, "in_stock": true, "return_days": 10},
+  {"id": "p009", "name": "UrbanCarry Laptop Backpack", "category": "backpack", "tags": ["backpack", "office", "laptop"], "store": "ByteBazaar", "price": 1299, "rating": 4.1, "reviews": 980, "delivery_days": 2, "in_stock": true, "return_days": 7},
+  {"id": "p010", "name": "SummitPack 45L", "category": "backpack", "tags": ["backpack", "hiking", "travel"], "store": "GearHouse", "price": 2499, "rating": 4.8, "reviews": 1340, "delivery_days": 6, "in_stock": true, "return_days": 15},
+
+  {"id": "p011", "name": "PulseFit Smartwatch", "category": "smartwatch", "tags": ["smartwatch", "fitness", "wearable"], "store": "QuickCart", "price": 3499, "rating": 4.3, "reviews": 7600, "delivery_days": 3, "in_stock": true, "return_days": 10},
+  {"id": "p012", "name": "ChronoLite Smartwatch", "category": "smartwatch", "tags": ["smartwatch", "budget", "wearable"], "store": "NovaMart", "price": 1799, "rating": 3.8, "reviews": 2200, "delivery_days": 5, "in_stock": true, "return_days": 5},
+  {"id": "p013", "name": "OrbitX Pro Smartwatch", "category": "smartwatch", "tags": ["smartwatch", "premium", "wearable", "amoled"], "store": "ByteBazaar", "price": 5999, "rating": 4.7, "reviews": 3100, "delivery_days": 2, "in_stock": true, "return_days": 15},
+
+  {"id": "p014", "name": "StrideFlex Running Shoes", "category": "shoes", "tags": ["shoes", "running", "sports"], "store": "GearHouse", "price": 2199, "rating": 4.5, "reviews": 4400, "delivery_days": 3, "in_stock": true, "return_days": 30},
+  {"id": "p015", "name": "CityWalk Casual Sneakers", "category": "shoes", "tags": ["shoes", "casual", "sneakers"], "store": "QuickCart", "price": 1399, "rating": 4.0, "reviews": 1900, "delivery_days": 2, "in_stock": true, "return_days": 10},
+  {"id": "p016", "name": "TrekGrip Trail Shoes", "category": "shoes", "tags": ["shoes", "hiking", "outdoor"], "store": "NovaMart", "price": 2899, "rating": 4.6, "reviews": 1120, "delivery_days": 5, "in_stock": true, "return_days": 15}
+]

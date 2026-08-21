@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agent — AI Shopping Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">◈</span>
+    <span class="brand-name">AGENT</span>
+    <span class="brand-sub">autonomous shopping</span>
+  </div>
+  <div class="topbar-meta">Track 1 — AI Growth &amp; Agentic Commerce</div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Tell it what you need.<br>It shops, compares, and checks out.</h1>
+    <p class="hero-sub">Describe a purchase in plain language. The agent parses your intent, searches every connected store, scores each option out loud, and completes a simulated checkout — no clicking through ten tabs.</p>
+
+    <form id="shop-form" class="shop-form">
+      <input
+        id="query-input"
+        type="text"
+        placeholder="e.g. best rated wireless mouse under 1000"
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="submit-btn">Send agent</button>
+    </form>
+    <div class="try-row">
+      <span>Try:</span>
+      <button type="button" class="chip" data-q="cheapest running shoes under 2500">cheapest running shoes under 2500</button>
+      <button type="button" class="chip" data-q="best rated smartwatch">best rated smartwatch</button>
+      <button type="button" class="chip" data-q="fast delivery earbuds under 2000">fast delivery earbuds under 2000</button>
+    </div>
+  </section>
+
+  <section id="results" class="results hidden">
+
+    <div class="panel trace-panel">
+      <div class="panel-label">Agent reasoning</div>
+      <div class="receipt" id="receipt"></div>
+    </div>
+
+    <div class="panel side-panel">
+      <div id="candidates-block">
+        <div class="panel-label">Candidates evaluated</div>
+        <div class="candidates" id="candidates"></div>
+      </div>
+
+      <div id="decision-block" class="decision-card hidden">
+        <div class="panel-label">Checkout</div>
+        <div class="decision-title" id="decision-title"></div>
+        <div class="decision-meta" id="decision-meta"></div>
+        <div class="order-stub" id="order-stub"></div>
+      </div>
+
+      <div id="empty-block" class="empty-card hidden">
+        No product matched that request. Try a wider budget or a different category.
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="foot">
+  Simulated catalog &amp; simulated checkout — built for demonstration, no real payments are processed.
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
